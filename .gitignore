@@ -1,0 +1,7 @@
+.Rhistory
+.RData
+.Rproj.user/
+data/*.csv
+output/
+Latex_Template/
+.DS_Store
